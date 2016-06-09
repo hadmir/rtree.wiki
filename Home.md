@@ -1,5 +1,7 @@
 RTree java class is implementation of R-Tree spatial index for indexing rectangles and querying intersection of rectangles inside this index with any given rectangle.
 
+All indexed rectangles are stored in two int[] arrays, which is easy to persist (on file, for example) and later reconstruct RTree object from disk.
+
 For example, we can insert many geometry features (streets, parks, ...) using bounding rectangles of these features, into RTree, and later we can query objects that are present inside some rectangle.
 
 RTree has two possible states, default is read/write mode, where you can both insert new rectangles and do queries. Second possibility is to turn RTree object into "compact" mode, which is read-only, you cannot insert new features, but it is much more compact in memory (and therefore also creates smaller file if RTree object is stored on disk).
