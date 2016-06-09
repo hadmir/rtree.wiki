@@ -6,7 +6,7 @@ RTree has two possible states, default is read/write mode, where you can both in
 
 ## Global rectangle:
 
-Global rectangle defines MIN and MAX coordinates of any object inside RTree. Coordinates outside these limits will be clipped when new objects are added to RTree. Global rectangle is defined in the beginning of Rtree.java class. By default is prepared for geographic coordinates (-180, 180) and (-90,90), multiplied by 1 million (integer):
+Global rectangle defines global MIN and MAX coordinates of any object inside RTree. Coordinates outside these limits will be clipped when new objects are added to RTree. Global rectangle is defined in the beginning of Rtree.java class. By default is prepared for geographic coordinates (-180, 180) and (-90,90), multiplied by 1 million (integer):
 
     final static public int GLOBAL_MIN_X = -180000000;
     final static public int GLOBAL_MIN_Y = -90000000;
