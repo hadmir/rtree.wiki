@@ -35,7 +35,7 @@ Turns Rtree into read-only, "Compact" mode. After turning to compact mode, you c
 
 
 **public void addObj(int id, int minX, int minY, int maxX, int maxY)**
-Adds single rectangle identified by id to RTree. Rectangle is defined by min/max coordinates. Coordinates are integers, so for geographic latitude and longitude coordinates, multiple values by 1 million (1000000). All coordinates must be inside "global rectangle" (see above).
+Adds single rectangle identified by id to RTree. Rectangle is defined by min/max coordinates. Coordinates are integers, so for geographic latitude and longitude coordinates, multiply values by 1 million (1000000). All coordinates must be inside "global rectangle" (see above).
 
 
 **public ArrayList<Integer> getIntersectingObjs(int minX, int minY, int maxX, int maxY, boolean removeDuplicates)**
