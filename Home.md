@@ -38,5 +38,5 @@ Turns Rtree into read-only, "Compact" mode. After turning to compact mode, you c
 Adds single rectangle identified by id to RTree. Rectangle is defined by min/max coordinates. Coordinates are integers, so for geographic latitude and longitude coordinates, multiply values by 1 million (1000000). All coordinates must be inside "global rectangle" (see above).
 
 
-**public ArrayList<Integer> getIntersectingObjs(int minX, int minY, int maxX, int maxY, boolean removeDuplicates)**
+**public ArrayList\<Integer\> getIntersectingObjs(int minX, int minY, int maxX, int maxY, boolean removeDuplicates)**
 Query function that returns ids of all object intersecting or overlapping query rectangle. Parameter removeDuplicates defines if you want to remove duplicate occurences of same id in results (true), or client will take care of it (false).
