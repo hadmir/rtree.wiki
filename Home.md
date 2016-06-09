@@ -31,7 +31,7 @@ Returns both arrays needed, if you want to persist this RTree instance on disk. 
 
 
 **public void turnToCompactMode()**
-Turns Rtree into read-only, "Compact" mode. After turning to compact mode, you cannot add more rectangles onto Rtree, you can only do queries. Size of both allocated arrays is smaller, however, in compact mode. This is usefull for tasks where all objects are added to RTree in first phase, and later only queries are used.
+Turns Rtree into read-only, "Compact" mode. After turning to compact mode, you cannot add more rectangles into Rtree, you can only do queries. Size of both allocated arrays is smaller, however, in compact mode. This is usefull for tasks where all objects are added to RTree in first phase, and later only queries are used.
 
 
 **public void addObj(int id, int minX, int minY, int maxX, int maxY)**
