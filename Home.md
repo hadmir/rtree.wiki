@@ -41,4 +41,4 @@ Adds single rectangle identified by id to RTree. Rectangle is defined by min/max
 
 
 **public ArrayList\<Integer\> getIntersectingObjs(int minX, int minY, int maxX, int maxY, boolean removeDuplicates)**
-Query function that returns ids of all object intersecting or overlapping query rectangle. Parameter removeDuplicates defines if you want to remove duplicate occurences of same id in results (true), or caller will take care of it (false).
+Query function that returns ids of all objects intersecting or overlapping query rectangle. Parameter removeDuplicates defines if you want to remove duplicate occurences of same id in results (true), or caller will take care of it (false).
